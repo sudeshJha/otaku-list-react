@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from "react";
+import { useEffect, useState } from "react";
 import { url } from "../App";
 import { Error } from "./Error";
 import Loader from "./Loader";

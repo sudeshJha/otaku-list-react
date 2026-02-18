@@ -1,24 +1,5 @@
-import React, { useState } from "react";
 import AnimeCard from "./AnimeCard";
 import useLocalStorage from "../hooks/useLocalStorage";
-
-const card = {
-  mal_id: 180,
-  url: "https://myanimelist.net/anime/180/Vandread",
-  images: {
-    jpg: {
-      image_url: "https://cdn.myanimelist.net/images/anime/5/75446.jpg",
-      small_image_url: "https://cdn.myanimelist.net/images/anime/5/75446t.jpg",
-      large_image_url: "https://cdn.myanimelist.net/images/anime/5/75446l.jpg",
-    },
-    webp: {
-      image_url: "https://cdn.myanimelist.net/images/anime/5/75446.webp",
-      small_image_url: "https://cdn.myanimelist.net/images/anime/5/75446t.webp",
-      large_image_url: "https://cdn.myanimelist.net/images/anime/5/75446l.webp",
-    },
-  },
-  title: "Vandread",
-};
 
 const AnimeCardContainer = ({ randomAnime, handleSelectedAnime, setModal }) => {
   const [page, setPage] = useLocalStorage(1, "page");

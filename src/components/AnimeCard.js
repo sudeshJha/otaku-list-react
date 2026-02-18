@@ -1,5 +1,3 @@
-import React from "react";
-
 const AnimeCard = ({ anime, handleSelectedAnime, setModal }) => {
   return (
     <div

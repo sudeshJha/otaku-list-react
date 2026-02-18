@@ -1,4 +1,3 @@
-import React from "react";
 import AnimeItem from "./AnimeItem";
 import { Error } from "./Error";
 

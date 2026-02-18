@@ -1,5 +1,3 @@
-import React, { useState } from "react";
-
 const Search = ({ query, setQuery }) => {
   const handleQuery = (e) => {
     setQuery(e.target.value);

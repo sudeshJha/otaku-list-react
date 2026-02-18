@@ -1,5 +1,3 @@
-import React from "react";
-
 const AnimeItem = ({ anime, handleSelectedAnime, setModal, removeAnime }) => {
   const notFoundMsg = "Not Found";
   const isRated = anime.myRating != null;
